@@ -1,0 +1,157 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+} */
+.app-sidebar {
+   width: 250px;
+    min-width: 250px;
+    background: #142238;
+    color: white;
+    padding: 30px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-brand {
+     display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 55px;
+    padding-left: 8px;
+}
+
+.app-brand:hover {
+    color: #22c58b;
+}
+
+.app-logo {
+    width: 38px;
+    height: 38px;
+    background: #22a879;
+    color: white;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.app-nav-title {
+    font-size: 11px;
+    color: #8493a8;
+    letter-spacing: 2px;
+    margin: 0 0 15px 12px;
+}
+
+.app-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.app-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 13px;
+    color: #b5c1d2;
+    border-radius: 9px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.app-nav-link span {
+    width: 23px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.app-nav-link:hover {
+    background: #243751;
+    color: white;
+}
+
+.app-nav-link.active {
+    background: #22a879;
+    color: white;
+}
+
+.app-sidebar-bottom {
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+.app-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    color: #fca5a5;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.app-logout:hover {
+    background: #29364b;
+    /* color: white; */
+}
+
+/* Other Pages Layout */
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    margin: -40px -5%;
+}
+
+.app-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 40px;
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+    .app-layout {
+        flex-direction: column;
+        margin: -25px -15px;
+    }
+
+    .app-sidebar {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: auto;
+        position: relative;
+        padding: 18px;
+    }
+
+    .app-brand {
+        margin-bottom: 20px;
+    }
+
+    .app-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-nav-link {
+        padding: 11px 7px;
+        font-size: 12px;
+        gap: 7px;
+    }
+
+    .app-sidebar-bottom {
+        margin-top: 12px;
+        padding-top: 5px;
+    }
+
+    .app-content {
+        padding: 25px 15px;
+    }
+}
